@@ -79,6 +79,21 @@ body {
   color: var(--color-text-primary);
 }
 
+.nav-github {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-github svg {
+  transition: transform 0.3s ease;
+}
+
+.nav-github:hover svg,
+.nav-github:focus svg {
+  transform: scale(1.1);
+}
+
 .sections {
   display: flex;
   flex-direction: column;
