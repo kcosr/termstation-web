@@ -288,23 +288,38 @@ body {
   background: linear-gradient(135deg, rgba(36, 45, 70, 0.45), rgba(16, 22, 39, 0.25));
 }
 
-.coming-soon-label {
+.coming-soon-label-wrapper {
+  position: relative;
+  z-index: 5;
   text-align: center;
   padding: 60px 24px;
 }
 
-.coming-soon-label span {
-  display: inline-block;
+.coming-soon-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   padding: 16px 48px;
   font-size: 1.1rem;
   font-weight: 600;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--color-text-secondary);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.03);
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+  cursor: pointer;
 }
+
+.coming-soon-label:hover,
+.coming-soon-label:focus {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
 
 .site-footer {
   padding: 48px 24px;

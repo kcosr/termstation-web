@@ -34,12 +34,12 @@ window.TERMSTATION_FAQ = [
   },
   {
     id: "open-source",
-    question: "Will it be open source?",
-    answer: "This is the plan, but be warned! Another motivation for building the tool was to evaluate different AI coding techniques and programming languages. Both the frontend and backend are written 100% by AI agents (Claude and Codex) in vanilla JavaScript—which the developer doesn't know—as the agents seemed to be most effective with it. It is surprisingly snappy, with no optimizations having been applied yet.",
+    question: "Is it open source?",
+    answer: "Yes! TermStation is now available as a pre-alpha release on <a href=\"https://github.com/kcosr/termstation\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>. Be warned though! Another motivation for building the tool was to evaluate different AI coding techniques and programming languages. Both the frontend and backend are written 100% by AI agents (Claude and Codex) in vanilla JavaScript—which the developer doesn't know—as the agents seemed to be most effective with it. It is surprisingly snappy, with no optimizations having been applied yet.",
   },
   {
     id: "release-date",
     question: "When will it be released?",
-    answer: "TermStation is expected to be released in Winter 2025/2026. To stay updated on TermStation development, follow the developer on X at <a href=\"https://x.com/kcosr\" target=\"_blank\" rel=\"noopener noreferrer\">@kcosr</a>. You can also check back here for the latest information about features and release status."
+    answer: "TermStation is now available as a pre-alpha release on <a href=\"https://github.com/kcosr/termstation\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>. To stay updated on TermStation development, follow the developer on X at <a href=\"https://x.com/kcosr\" target=\"_blank\" rel=\"noopener noreferrer\">@kcosr</a>. You can also check back here for the latest information about features and release status."
   }
 ];
